@@ -20,3 +20,4 @@ excluded-modules:
   - github.com/newrelic/nrdot-collector-components/cmd/nrdotcol
   - github.com/newrelic/nrdot-collector-components/cmd/oteltestbedcol
   - github.com/newrelic/nrdot-collector-components/internal/tools
+  - github.com/newrelic/nrdot-collector-components/internal/tools/golangci-lint

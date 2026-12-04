@@ -67,6 +67,13 @@ $(TOOLS_BIN_DIR):
 $(TOOLS_BIN_NAMES): $(TOOLS_BIN_DIR) $(TOOLS_MOD_DIR)/go.mod
 	cd $(TOOLS_MOD_DIR) && GOOS="" GOARCH="" $(GOCMD) build -o $@ -trimpath $(filter %/$(notdir $@),$(TOOLS_PKG_NAMES))
 
+# golangci-lint is built from its own module so its dependency graph does not conflict with the
+# other tools (e.g. gobwas/glob v1 pulled in by core's strmatch breaks depguard/protogetter).
+GOLANGCI_LINT_MOD_DIR := $(TOOLS_MOD_DIR)/golangci-lint
+install-tools: $(TOOLS_BIN_DIR)/golangci-lint
+$(TOOLS_BIN_DIR)/golangci-lint: $(TOOLS_BIN_DIR) $(GOLANGCI_LINT_MOD_DIR)/go.mod
+	cd $(GOLANGCI_LINT_MOD_DIR) && GOOS="" GOARCH="" $(GOCMD) build -o $@ -trimpath github.com/golangci/golangci-lint/v2/cmd/golangci-lint
+
 ACTIONLINT          := $(TOOLS_BIN_DIR)/actionlint
 ADDLICENSE          := $(TOOLS_BIN_DIR)/addlicense
 NRLICENSE           := $(TOOLS_BIN_DIR)/nrlicense

@@ -6,6 +6,7 @@ extension/usecaseextension
 internal/common
 internal/coreinternal
 internal/tools
+internal/tools/golangci-lint
 processor/adaptivetelemetryprocessor
 receiver/nopreceiver
 testbed
