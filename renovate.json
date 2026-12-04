@@ -5,6 +5,16 @@
     "customManagers:githubActionsVersions",
     "helpers:pinGitHubActionDigests"
   ],
+  "customManagers": [
+    {
+      "description": "Tool versions pinned in Makefile.Common via a '# renovate: datasource=... depName=...' comment",
+      "customType": "regex",
+      "managerFilePatterns": ["/^Makefile\\.Common$/"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>[a-z-]+) depName=(?<depName>\\S+)\\n[A-Z_]+\\s*:?=\\s*(?<currentValue>\\S+)"
+      ]
+    }
+  ],
   "schedule": ["on tuesday"],
   "automerge": false,
   "dependencyDashboard": false,
