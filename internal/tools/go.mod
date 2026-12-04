@@ -171,4 +171,4 @@ replace github.com/newrelic/nrdot-collector-components/cmd/nrlicense => ../../cm
 // version-agnostic so it keeps applying when a dependency bumps yaml/v4. Waiting on:
 //   - https://github.com/rhysd/actionlint/pull/735
 //   - https://github.com/rhysd/actionlint/issues/765
-replace go.yaml.in/yaml/v4 => go.yaml.in/yaml/v4 v4.0.0-rc.3
+replace go.yaml.in/yaml/v4 => go.yaml.in/yaml/v4 v4.0.0
