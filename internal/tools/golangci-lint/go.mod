@@ -2,7 +2,10 @@ module github.com/newrelic/nrdot-collector-components/internal/tools/golangci-li
 
 go 1.26.0
 
-require github.com/golangci/golangci-lint/v2 v2.15.0
+require (
+	github.com/golangci/golangci-lint/v2 v2.15.0
+	go.uber.org/goleak v1.3.0
+)
 
 require (
 	4d63.com/gocheckcompilerdirectives v1.4.0 // indirect

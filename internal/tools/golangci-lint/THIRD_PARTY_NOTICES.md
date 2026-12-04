@@ -1,0 +1,30 @@
+# Third Party Notices
+
+New Relic collector components and tools use source code from third party libraries which carry their own copyright notices
+and license terms. These notices are provided below.
+
+In the event that a required notice is missing or incorrect, please notify us by e-mailing
+[open-source@newrelic.com](mailto:open-source@newrelic.com).
+
+For any licenses that require the disclosure of source code, the source code
+can be found at https://github.com/newrelic/nrdot-collector-components.
+
+
+
+
+## [github.com/golangci/golangci-lint/v2](https://github.com/golangci/golangci-lint)
+
+Distributed under the following license(s):
+
+* GPL-3.0
+
+
+
+## [go.uber.org/goleak](https://go.uber.org/goleak)
+
+Distributed under the following license(s):
+
+* MIT
+
+
+
