@@ -67,6 +67,17 @@ $(TOOLS_BIN_DIR):
 $(TOOLS_BIN_NAMES): $(TOOLS_BIN_DIR) $(TOOLS_MOD_DIR)/go.mod
 	cd $(TOOLS_MOD_DIR) && GOOS="" GOARCH="" $(GOCMD) build -o $@ -trimpath $(filter %/$(notdir $@),$(TOOLS_PKG_NAMES))
 
+# golangci-lint is installed at a pinned version, outside the tools module, so its dependency graph is
+# resolved on its own. Sharing a graph with the other tools broke the build when core's strmatch pulled in
+# gobwas/glob v1, which depguard/protogetter (golangci-lint dependencies) are not compatible with.
+# Renovate bumps the version below (see renovate.json).
+# renovate: datasource=go depName=github.com/golangci/golangci-lint/v2
+GOLANGCI_LINT_VERSION := v2.15.0
+
+install-tools: $(TOOLS_BIN_DIR)/golangci-lint
+$(TOOLS_BIN_DIR)/golangci-lint: $(TOOLS_BIN_DIR) $(SRC_ROOT)/Makefile.Common
+	cd $(TOOLS_BIN_DIR) && GOOS="" GOARCH="" GOBIN=$(TOOLS_BIN_DIR) GOFLAGS=-trimpath $(GOCMD) install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@$(GOLANGCI_LINT_VERSION)
+
 ACTIONLINT          := $(TOOLS_BIN_DIR)/actionlint
 ADDLICENSE          := $(TOOLS_BIN_DIR)/addlicense
 NRLICENSE           := $(TOOLS_BIN_DIR)/nrlicense

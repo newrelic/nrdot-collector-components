@@ -36,14 +36,6 @@ Distributed under the following license(s):
 
 
 
-## [github.com/golangci/golangci-lint/v2](https://github.com/golangci/golangci-lint)
-
-Distributed under the following license(s):
-
-* GPL-3.0
-
-
-
 ## [github.com/google/addlicense](https://github.com/google/addlicense)
 
 Distributed under the following license(s):
