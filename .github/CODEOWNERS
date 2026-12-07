@@ -16,17 +16,17 @@
 
 # Start components list
 
-cmd/codecovgen/                       @newrelic/ac
-cmd/nrdotcol/                         @newrelic/ac
-cmd/oteltestbedcol/                   @newrelic/ac
-exporter/nopexporter/                 @newrelic/ac
-extension/usecaseextension/           @newrelic/ac @newrelic/otelcomm
-internal/common/                      @newrelic/ac
-internal/coreinternal/                @newrelic/ac
-internal/tools/                       @newrelic/ac
-processor/adaptivetelemetryprocessor/ @newrelic/ac @newrelic/dbi @newrelic/ohai
-receiver/nopreceiver/                 @newrelic/ac
-testbed/                              @newrelic/ac
+cmd/codecovgen/                       @newrelic/otelcomm @newrelic/ac
+cmd/nrdotcol/                         @newrelic/otelcomm @newrelic/ac
+cmd/oteltestbedcol/                   @newrelic/otelcomm @newrelic/ac
+exporter/nopexporter/                 @newrelic/otelcomm @newrelic/ac
+extension/usecaseextension/           @newrelic/otelcomm @newrelic/ac @newrelic/otelcomm
+internal/common/                      @newrelic/otelcomm @newrelic/ac
+internal/coreinternal/                @newrelic/otelcomm @newrelic/ac
+internal/tools/                       @newrelic/otelcomm @newrelic/ac
+processor/adaptivetelemetryprocessor/ @newrelic/otelcomm @newrelic/ac @newrelic/dbi @newrelic/ohai
+receiver/nopreceiver/                 @newrelic/otelcomm @newrelic/ac
+testbed/                              @newrelic/otelcomm @newrelic/ac
 
 # End components list
 
