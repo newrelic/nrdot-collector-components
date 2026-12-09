@@ -37,7 +37,7 @@ jobs:
         with:
           path: nrdot-collector-components
           fetch-tags: true
-          token: ${{ secrets.RELEASE_TOKEN }}
+          token: ${{ secrets.AC_BOT_TOKEN }}
 
       - name: Close pending update-otel PRs
         run: |
@@ -57,13 +57,13 @@ jobs:
             done
           fi
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
 
       - name: Import GPG key
         uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd # v7
         with:
-          gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
-          passphrase: ${{ secrets.GPG_PASSPHRASE }}
+          gpg_private_key: ${{ secrets.AC_GPG_PRIVATE_KEY_BASE_64 }}
+          passphrase: ${{ secrets.AC_GPG_PASSPHRASE }}
           git_user_signingkey: true
           git_commit_gpgsign: true
           workdir: nrdot-collector-components
@@ -163,7 +163,7 @@ jobs:
         if: steps.check-prerequisites.outputs.meets-prereqs == 'true'
         working-directory: nrdot-collector-components
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
           REPO: ${{ github.repository }}
           CANDIDATE_BETA: ${{ steps.versions.outputs.candidate-beta }}
           CURRENT_BETA: ${{ steps.versions.outputs.current-beta }}

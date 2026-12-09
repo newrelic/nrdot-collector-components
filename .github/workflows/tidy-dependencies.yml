@@ -43,8 +43,8 @@ jobs:
       - name: Import GPG key
         uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd # v7
         with:
-          gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
-          passphrase: ${{ secrets.GPG_PASSPHRASE }}
+          gpg_private_key: ${{ secrets.AC_GPG_PRIVATE_KEY_BASE_64 }}
+          passphrase: ${{ secrets.AC_GPG_PASSPHRASE }}
           git_user_signingkey: true
           git_commit_gpgsign: true
       - name: go mod tidy, make gennrdotcol and make genoteltestbedcol
@@ -54,7 +54,7 @@ jobs:
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git diff --exit-code || (git add . && git commit -m "go mod tidy, make gennrdotcol and make genoteltestbedcol" && git push origin "HEAD:$HEAD_REF")
         env:
-          GITHUB_TOKEN: ${{ secrets.OTELCOMBOT_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.AC_BOT_TOKEN }}
           HEAD_REF: ${{ github.head_ref }}
       - uses: actions-ecosystem/action-remove-labels@2ce5d41b4b6aa8503e285553f75ed56e0a40bae0 # v1
         with:
