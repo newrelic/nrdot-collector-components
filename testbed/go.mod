@@ -6,8 +6,8 @@ require (
 	github.com/fluent/fluent-logger-golang v1.10.2
 	github.com/newrelic/nrdot-collector-components/internal/common v0.166.0
 	github.com/newrelic/nrdot-collector-components/internal/coreinternal v0.166.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/core/xidutils v0.166.0
-	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/golden v0.166.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/core/xidutils v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/golden v0.167.0
 	github.com/shirou/gopsutil/v4 v4.26.11
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/collector/component v1.73.0
