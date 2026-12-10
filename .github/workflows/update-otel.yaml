@@ -67,8 +67,8 @@ jobs:
           LAST_CONTRIB_COMMIT="$(git -C ./opentelemetry-collector-contrib/ rev-parse HEAD)"
           GO_VERSION="$(grep '^go ' ./opentelemetry-collector/service/go.mod | awk '{print $2}')"
           cd nrdot-collector-components
-          git config user.name "agent-control-bot"
-          git config user.email "svc-agent-control@newrelic.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           branch="update-otel-$(date +%s)"
           git checkout -b "$branch"
           make gennrdotcol

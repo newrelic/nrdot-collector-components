@@ -169,8 +169,8 @@ jobs:
           CURRENT_BETA: ${{ steps.versions.outputs.current-beta }}
           SYNC_UPSTREAM: ${{ steps.versions.outputs.sync-upstream }}
         run: |
-          git config user.name "agent-control-bot"
-          git config user.email "svc-agent-control@newrelic.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           ./.github/workflows/scripts/release-prepare-release.sh
 
       - name: Send notification to Slack
