@@ -5,3 +5,5 @@ status:
   class: cmd
   codeowners:
     active: []
+
+# temporary comment to trigger the check-codeowners workflow (test only)
