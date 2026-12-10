@@ -5,3 +5,5 @@ status:
   class: cmd
   codeowners:
     active: []
+
+# temporary change to trigger the codeowners check
