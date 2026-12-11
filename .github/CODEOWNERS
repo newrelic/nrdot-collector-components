@@ -20,7 +20,7 @@ cmd/codecovgen/                       @newrelic/ac
 cmd/nrdotcol/                         @newrelic/ac
 cmd/oteltestbedcol/                   @newrelic/ac
 exporter/nopexporter/                 @newrelic/ac
-extension/usecaseextension/           @newrelic/ac
+extension/usecaseextension/           @newrelic/ac @newrelic/ac
 internal/common/                      @newrelic/ac
 internal/coreinternal/                @newrelic/ac
 internal/tools/                       @newrelic/ac
