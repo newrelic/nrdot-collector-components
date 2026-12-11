@@ -7,7 +7,7 @@
 | Distributions | [nrdot] |
 | Issues        | [![Open issues](https://img.shields.io/github/issues-search/newrelic/nrdot-collector-components?query=is%3Aissue%20is%3Aopen%20label%3Aextension%2Fusecase%20&label=open&color=orange&logo=opentelemetry)](https://github.com/newrelic/nrdot-collector-components/issues?q=is%3Aopen+is%3Aissue+label%3Aextension%2Fusecase) [![Closed issues](https://img.shields.io/github/issues-search/newrelic/nrdot-collector-components?query=is%3Aissue%20is%3Aclosed%20label%3Aextension%2Fusecase%20&label=closed&color=blue&logo=opentelemetry)](https://github.com/newrelic/nrdot-collector-components/issues?q=is%3Aclosed+is%3Aissue+label%3Aextension%2Fusecase) |
 | Code coverage | [![codecov](https://codecov.io/github/newrelic/nrdot-collector-components/graph/main/badge.svg?component=extension_usecase)](https://app.codecov.io/gh/newrelic/nrdot-collector-components/tree/main/?components%5B0%5D=extension_usecase&displayType=list) |
-| [Code Owners](https://github.com/newrelic/nrdot-collector-components/blob/main/CONTRIBUTING.md)    | [@newrelic/otelcomm](https://www.github.com/newrelic/otelcomm) |
+| [Code Owners](https://github.com/newrelic/nrdot-collector-components/blob/main/CONTRIBUTING.md)    | [@newrelic/ac](https://www.github.com/newrelic/ac) |
 
 [alpha]: https://github.com/open-telemetry/opentelemetry-collector/blob/main/docs/component-stability.md#alpha
 [nrdot]: https://github.com/newrelic/nrdot-collector-releases
