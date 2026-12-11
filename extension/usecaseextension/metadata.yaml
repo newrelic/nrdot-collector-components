@@ -7,7 +7,7 @@ status:
     alpha: [extension]
   distributions: [nrdot]
   codeowners:
-    active: [newrelic/otelcomm]
+    active: [newrelic/ac]
     seeking_new: false
 tests:
   config:
